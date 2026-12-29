@@ -87,3 +87,19 @@ Words contain underscores, colons and digits
   (word)
   (word)
   (word))
+
+==================
+Hyphens inside words
+==================
+
+parse-numbers a--b2 a - b -1 a-
+
+---
+
+(source_file
+  (word)
+  (word)
+  (word)
+  (word)
+  (number)
+  (word))

@@ -49,7 +49,6 @@ Keys
     (word))
   (curly_group
     (word)
-    (word)
     (property)
     (variable)
     (word)

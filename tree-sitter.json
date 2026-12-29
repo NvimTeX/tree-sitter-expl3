@@ -6,7 +6,8 @@
       "scope": "source.expl3",
       "file-types": ["expl3"],
       "injection-regex": "^expl3$",
-      "highlights": "queries/highlights.scm"
+      "highlights": "queries/highlights.scm",
+      "injections": "queries/injections.scm"
     }
   ],
   "metadata": {

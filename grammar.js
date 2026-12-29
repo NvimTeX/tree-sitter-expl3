@@ -79,7 +79,9 @@ export default grammar({
 
     number: (_) => /[0-9]+(\.[0-9]+)?/,
 
-    word: (_) => new RustRegex(`${PLAIN}(${PLAIN}|[0-9])*`),
+    // With hyphens inside, as in the key `parse-numbers`
+    word: (_) =>
+      new RustRegex(`${PLAIN}(${PLAIN}|[0-9])*(-+(${PLAIN}|[0-9])+)*`),
 
     line_comment: (_) => /%[^\r\n]*/,
 
