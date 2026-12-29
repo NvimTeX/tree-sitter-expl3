@@ -1,0 +1,80 @@
+==================
+Definition
+==================
+
+\cs_new_protected:Npn \module_name:nn #1#2 % comment {
+  {
+    \tl_set:Nn \l_module_tl { a~b }
+    \tl_map_inline:nn {#1} { \foo:n {##1} }
+  }
+
+---
+
+(source_file
+  (function)
+  (function)
+  (parameter)
+  (parameter)
+  (line_comment)
+  (curly_group
+    (function)
+    (variable)
+    (curly_group
+      (word)
+      (space)
+      (word))
+    (function)
+    (curly_group
+      (parameter))
+    (curly_group
+      (function)
+      (curly_group
+        (parameter)))))
+
+==================
+Keys
+==================
+
+\keys_define:nn { module }
+  {
+    parse-numbers .bool_set:N = \l_module_bool ,
+    name.code:n = {#1}
+  }
+
+---
+
+(source_file
+  (function)
+  (curly_group
+    (word))
+  (curly_group
+    (word)
+    (word)
+    (property)
+    (variable)
+    (word)
+    (property)
+    (curly_group
+      (parameter))))
+
+==================
+Numbers and characters
+==================
+
+\int_compare:nNnTF { 1 + 2 } > { 10 } 0.5 em ^^M ^^7f a^2
+
+---
+
+(source_file
+  (function)
+  (curly_group
+    (number)
+    (number))
+  (curly_group
+    (number))
+  (number)
+  (word)
+  (character)
+  (character)
+  (word)
+  (number))

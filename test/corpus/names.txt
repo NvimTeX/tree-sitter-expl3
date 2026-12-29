@@ -1,0 +1,89 @@
+==================
+Functions
+==================
+
+\cs_new:Npn \module_name:nnTF
+\__module_name:
+\@@_name:nN \::n \:::
+\use:n\foo:n
+
+---
+
+(source_file
+  (function)
+  (function)
+  (function)
+  (function)
+  (function)
+  (function)
+  (function)
+  (function))
+
+==================
+Variables, constants, quarks and scan marks
+==================
+
+\l_module_name_tl \g__module_name_int \l_@@_name_bool
+\c_space_tl \q_stop \s__module_stop
+
+---
+
+(source_file
+  (variable)
+  (variable)
+  (variable)
+  (variable)
+  (variable)
+  (variable))
+
+==================
+A colon makes a function, whatever the prefix
+==================
+
+\c_foo:n \l_foo:
+
+---
+
+(source_file
+  (function)
+  (function))
+
+==================
+Other commands
+==================
+
+\emph \foo_bar \l@name \\ \{ \} \% \~ \^^M \^
+\list_x
+
+---
+
+(source_file
+  (command)
+  (command)
+  (command)
+  (command)
+  (command)
+  (command)
+  (command)
+  (command)
+  (command)
+  (command)
+  (command))
+
+==================
+Words contain underscores, colons and digits
+==================
+
+\use:c { __module_ #1 _name:nn } x2 tl_set:Nn é
+
+---
+
+(source_file
+  (function)
+  (curly_group
+    (word)
+    (parameter)
+    (word))
+  (word)
+  (word)
+  (word))

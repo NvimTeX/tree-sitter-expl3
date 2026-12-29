@@ -1,0 +1,46 @@
+==================
+Unclosed group
+==================
+
+\foo:n { a { b }
+\bar:n
+
+---
+
+(source_file
+  (function)
+  (curly_group
+    (word)
+    (curly_group
+      (word))
+    (function)))
+
+==================
+Brace that closes nothing
+==================
+
+a } \foo:n { b }
+
+---
+
+(source_file
+  (word)
+  (stray)
+  (function)
+  (curly_group
+    (word)))
+
+==================
+Half a name
+==================
+
+\ \l_ \foo_ # ##
+
+---
+
+(source_file
+  (command)
+  (command)
+  (command)
+  (parameter)
+  (parameter))
